@@ -280,7 +280,7 @@ img {
 
 .hero-image-bg {
   position: absolute;
-  inset: 15px -15px -15px 15px;
+  inset: 15px;
   background: #DCD0FF;
   border-radius: 25px;
   transform: rotate(3deg);
@@ -711,4 +711,14 @@ img {
 }
 #products {
   scroll-margin-top: 100px;
+}
+@media (max-width: 768px) {
+  .hero-image {
+    overflow: hidden;
+  }
+
+  .hero-image-bg {
+    inset: 10px;
+    transform: rotate(2deg);
+  }
 }
