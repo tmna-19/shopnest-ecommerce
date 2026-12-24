@@ -19,6 +19,16 @@ function Navbar({ cartCount = 0, searchTerm, onSearchChange }) {
         </nav>
 
         <div className="nav-actions">
+          <div className="search-box">
+            <Search size={19} />
+            <input
+              type="text"
+              placeholder="Search products..."
+              value={searchTerm}
+              onChange={(e) => onSearchChange(e.target.value)}
+            />
+          </div>
+
           <button className="icon-btn" aria-label="Wishlist">
             <Heart size={20} />
           </button>
@@ -36,16 +46,6 @@ function Navbar({ cartCount = 0, searchTerm, onSearchChange }) {
           <button className="mobile-menu" aria-label="Menu">
             <Menu size={23} />
           </button>
-        </div>
-
-        <div className="search-box">
-          <Search size={19} />
-          <input
-            type="text"
-            placeholder="Search products..."
-            value={searchTerm}
-            onChange={(e) => onSearchChange(e.target.value)}
-          />
         </div>
       </div>
     </header>

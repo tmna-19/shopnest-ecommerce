@@ -17,6 +17,14 @@ https://github.com/tmna-19/shopnest-ecommerce
 - Shopping cart with quantity updates and item removal
 - Cart total calculation
 - Responsive desktop, tablet, and mobile layouts
+## 📸 Project Preview
+
+### Desktop View
+![ShopNest Desktop Screenshot](./screenshots/desktop.png)
+
+### Mobile View
+![ShopNest Mobile Screenshot](./screenshots/mobile1.png)
+![ShopNest Mobile Screenshot](./screenshots/mobile2.png)
 
 ## Tech Stack
 - React.js
