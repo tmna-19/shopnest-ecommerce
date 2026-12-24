@@ -1,0 +1,78 @@
+
+.promo-banner {
+  margin: 70px auto;
+  max-width: 1200px;
+  padding: 55px 65px;
+  border-radius: 24px;
+  background: linear-gradient(120deg, #5B2BCB, #9168F5);
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  overflow: hidden;
+}
+
+.promo-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  letter-spacing: 1px;
+  margin-bottom: 18px;
+}
+
+.promo-content h2 {
+  font-size: 36px;
+  line-height: 1.2;
+  margin-bottom: 14px;
+}
+
+.promo-content p {
+  color: #E8DEFF;
+  margin-bottom: 25px;
+}
+
+.promo-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: white;
+  color: #6C3CE9;
+  padding: 13px 22px;
+  border-radius: 10px;
+  font-weight: 700;
+}
+
+.promo-discount {
+  width: 180px;
+  height: 180px;
+  border: 2px dashed rgba(255,255,255,0.7);
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.promo-discount strong {
+  font-size: 48px;
+}
+
+@media (max-width: 650px) {
+  .promo-banner {
+    margin: 40px 16px;
+    padding: 35px 25px;
+    gap: 25px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .promo-content h2 {
+    font-size: 28px;
+  }
+
+  .promo-discount {
+    width: 130px;
+    height: 130px;
+  }
+}
