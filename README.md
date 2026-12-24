@@ -1,16 +1,79 @@
-# React + Vite
+# ShopNest – E-commerce Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive e-commerce website built using React, Vite, and CSS. ShopNest provides a clean shopping interface with product browsing, search, product details, and shopping cart functionality.
 
-Currently, two official plugins are available:
+## Live Demo
+https://shopnest-ecommerce-q7dm.vercel.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## GitHub Repository
+https://github.com/tmna-19/shopnest-ecommerce
 
-## React Compiler
+## Features
+- Responsive homepage with navigation and hero banner
+- Product categories and product listing cards
+- Product search and category filtering
+- Individual product details pages
+- Add to Cart functionality
+- Shopping cart with quantity updates and item removal
+- Cart total calculation
+- Responsive desktop, tablet, and mobile layouts
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
+- React.js
+- JavaScript
+- Vite
+- CSS3
+- React Router DOM
+- Lucide React
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 1. Clone the repository
+```bash
+git clone https://github.com/tmna-19/shopnest-ecommerce.git
+```
+
+### 2. Navigate to the project
+```bash
+cd shopnest-ecommerce
+```
+
+### 3. Install dependencies
+```bash
+npm install
+```
+
+### 4. Start the development server
+```bash
+npm run dev
+```
+
+### 5. Build for production
+```bash
+npm run build
+```
+
+## Project Structure
+```text
+shopnest/
+├── public/
+├── src/
+│   ├── components/
+│   ├── data/
+│   ├── pages/
+│   ├── App.jsx
+│   ├── index.css
+│   └── main.jsx
+├── vercel.json
+├── package.json
+└── README.md
+```
+
+## Deployment
+Deployed using Vercel.
+
+## Note
+The checkout interaction is currently a demo. No real payment processing is implemented.
+
+---
+Developed as an e-commerce website design and development assignment.

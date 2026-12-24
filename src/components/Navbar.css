@@ -1,3 +1,5 @@
+
+/* Search bar */
 .search-box {
   display: flex;
   align-items: center;
@@ -6,6 +8,7 @@
   padding: 11px 15px;
   border-radius: 10px;
   color: #777386;
+  min-width: 0;
 }
 
 .search-box input {
@@ -13,10 +16,65 @@
   outline: none;
   background: transparent;
   width: 160px;
+  min-width: 0;
   color: #24212D;
   font-size: 13px;
 }
 
 .search-box input::placeholder {
   color: #9994A8;
+}
+
+/* Mobile navbar */
+@media (max-width: 768px) {
+  .nav-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 14px;
+    padding: 14px 18px;
+  }
+
+  .logo {
+    order: 1;
+  }
+
+  .nav-links {
+    display: none;
+  }
+
+  .nav-actions {
+    order: 2;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .search-box {
+    order: 3;
+    flex: 0 0 100%;
+    width: 100%;
+    padding: 12px 15px;
+  }
+
+  .search-box input {
+    width: 100%;
+    flex: 1;
+  }
+
+  .login-btn,
+  .mobile-menu {
+    display: none;
+  }
+}
+
+@media (max-width: 400px) {
+  .nav-container {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+
+  .nav-actions {
+    gap: 9px;
+  }
 }
